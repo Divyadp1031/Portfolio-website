@@ -1,0 +1,496 @@
+
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "hi there",
+        "hello there", "good morning", "good afternoon",
+        "good evening", "hey neurochat", "hi neurochat",
+        "hello neurochat", "how are you", "how is it going",
+        "can we chat", "start chat", "I want to know about Divya",
+        "nice to meet you", "hey there", "greetings",
+        "is anyone there"
+      ],
+      "responses": [
+        "Hi! I'm NeuroChat, Divya Priya's portfolio assistant. Ask me about her skills, projects, internships, education, or achievements."
+      ]
+    },
+    {
+      "tag": "about_me",
+      "patterns": [
+        "tell me about yourself", "who is Divya Priya",
+        "introduce Divya", "tell me about Divya",
+        "give me a brief introduction", "describe your profile",
+        "what is your professional background",
+        "summarize your resume", "what do you do",
+        "who are you", "tell me about your background",
+        "give me your introduction", "what is your profile",
+        "describe Divya Priya", "I want to know about you",
+        "can you introduce yourself", "what kind of developer are you",
+        "tell me about your professional profile",
+        "give me an overview of your background",
+        "what is your professional summary"
+      ],
+      "responses": [
+        "Divya Priya M is a Full-Stack Developer with experience in React.js, Node.js, Python, Django, backend APIs, and database-driven applications. She also has experience with OCR, NLP, Machine Learning, and Generative AI projects."
+      ]
+    },
+    {
+      "tag": "skills",
+      "patterns": [
+        "what are your technical skills", "list your skills",
+        "what technologies do you know", "what is your tech stack",
+        "tell me about your skill set", "which technologies have you used",
+        "what technical abilities do you have", "what skills are on your resume",
+        "what tools do you know", "what programming skills do you have",
+        "what are your core competencies", "list your technical abilities",
+        "what technologies can you work with", "which tools have you used",
+        "what are your development skills", "what are your IT skills",
+        "tell me your technical expertise", "what can you develop",
+        "which technologies do you work with", "give me your skills overview"
+      ],
+      "responses": [
+        "Divya's skills include Python, HTML, CSS, JavaScript, React.js, Tailwind CSS, Flask, Django, FastAPI, Node.js, SQL, SQLite, MySQL, MongoDB, AWS EC2 and S3, OCR, NLP, Hugging Face Transformers, LLMs, Generative AI, Git, GitHub, REST APIs, and Firebase."
+      ]
+    },
+    {
+      "tag": "programming_languages",
+      "patterns": [
+        "which programming languages do you know",
+        "what programming language do you use",
+        "do you know Python", "are you a Python developer",
+        "what is your main programming language",
+        "tell me about your coding skills",
+        "which language do you use for backend development",
+        "what language did you use in your projects",
+        "do you have Python experience", "what coding languages are you familiar with",
+        "can you code in Python", "what languages are on your resume",
+        "which language did you use for AI projects",
+        "what is your programming background",
+        "have you worked with Python", "which language do you prefer for development",
+        "tell me your programming experience",
+        "what language do you use for machine learning",
+        "what languages have you used professionally",
+        "what is your coding language"
+      ],
+      "responses": [
+        "Python is the programming language listed in Divya's resume. She has used it in backend development and AI-related projects with frameworks such as Django, Flask, and FastAPI."
+      ]
+    },
+    {
+      "tag": "frontend_skills",
+      "patterns": [
+        "what frontend skills do you have", "do you know React",
+        "have you used Tailwind CSS", "what frontend technologies do you know",
+        "can you build responsive websites", "tell me about your UI development",
+        "which frontend frameworks have you used", "do you know HTML and CSS",
+        "have you worked with JavaScript", "what do you use to build user interfaces",
+        "what frontend tools are on your resume", "how much React experience do you have",
+        "what technologies do you use for web design",
+        "have you developed reusable UI components",
+        "what frontend work did you do during your internship",
+        "can you develop a responsive interface",
+        "tell me about your React skills", "what is your web development stack",
+        "have you used Tailwind in projects", "which web technologies do you know"
+      ],
+      "responses": [
+        "Divya's frontend skills include HTML, CSS, JavaScript, React.js, and Tailwind CSS. At Cybomb Technologies, she developed responsive frontend modules and reusable UI components."
+      ]
+    },
+    {
+      "tag": "backend_skills",
+      "patterns": [
+        "what backend technologies do you know", "do you know Django",
+        "have you worked with Flask", "what is your FastAPI experience",
+        "do you know Node.js", "can you develop backend APIs",
+        "tell me about your backend skills", "which Python backend frameworks do you know",
+        "what backend frameworks are on your resume",
+        "have you built REST APIs", "how do you implement CRUD operations",
+        "what did you use for server side development",
+        "can you work on backend development",
+        "which backend technology did you use in your projects",
+        "tell me about your API development experience",
+        "have you used FastAPI in a project",
+        "what is your experience with Django",
+        "what server side technologies have you used",
+        "which frameworks do you use with Python",
+        "do you have backend development experience"
+      ],
+      "responses": [
+        "Divya's backend technologies include Flask, Django, FastAPI, and Node.js. Her resume highlights backend API integration, CRUD operations, database connectivity, and Python-based application development."
+      ]
+    },
+    {
+      "tag": "database_skills",
+      "patterns": [
+        "which databases do you know", "do you know SQL",
+        "have you used MySQL", "what database technologies have you used",
+        "do you know MongoDB", "have you worked with SQLite",
+        "what are your database skills", "have you used Firebase",
+        "which database did you use in your projects",
+        "tell me about your SQL experience", "can you write SQL queries",
+        "what databases are on your resume", "have you done database management",
+        "what is your experience with MySQL Workbench",
+        "have you connected Python to a database",
+        "do you know relational databases", "what database tools have you used",
+        "have you implemented CRUD operations",
+        "what databases have you worked with professionally",
+        "tell me about your database development experience"
+      ],
+      "responses": [
+        "Divya has worked with SQL, SQLite, MySQL, MongoDB, and Firebase. Her experience includes SQL queries, real-time database synchronization, CRUD operations, and Python scripts for database interaction."
+      ]
+    },
+    {
+      "tag": "ai_ml_skills",
+      "patterns": [
+        "what are your AI skills", "do you know machine learning",
+        "what is your NLP experience", "have you worked with generative AI",
+        "do you know large language models", "what AI technologies have you used",
+        "tell me about your artificial intelligence skills",
+        "have you worked with OCR", "what is your experience with transformers",
+        "do you know Hugging Face", "what AI projects have you built",
+        "have you used LLMs in a project", "what is your machine learning background",
+        "how have you applied AI in your projects",
+        "tell me about your natural language processing experience",
+        "what technologies do you use for AI development",
+        "have you developed an AI application",
+        "what is your experience with text processing",
+        "have you worked on document extraction using AI",
+        "what generative AI tools are on your resume"
+      ],
+      "responses": [
+        "Divya's AI-related skills include OCR, NLP, Machine Learning, Hugging Face Transformers, LLMs, and Generative AI. She has applied AI technologies in document extraction and verification and enterprise incident intelligence projects."
+      ]
+    },
+    {
+      "tag": "projects",
+      "patterns": [
+        "tell me about your projects", "what projects have you completed",
+        "show me your projects", "which applications have you developed",
+        "describe your project experience", "what are your main projects",
+        "list all your projects", "what have you built",
+        "can you explain your projects", "how many projects are on your resume",
+        "give me an overview of your projects", "what projects have you worked on",
+        "tell me about the projects you developed",
+        "what are your portfolio projects", "which projects did you build",
+        "can you describe your technical projects",
+        "what applications have you worked on",
+        "what are your major academic and technical projects",
+        "tell me about your development work",
+        "give me a summary of your projects"
+      ],
+      "responses": [
+        "Divya's main projects are the Semi-Categorized Data Extraction and Verification System, the AI Incident Intelligence System, and the ACE-SkillSync Matching System. They demonstrate her experience in OCR, NLP, Generative AI, FastAPI, Django, Flask, databases, and recruitment matching."
+      ]
+    },
+    {
+      "tag": "document_verification_project",
+      "patterns": [
+        "explain your document verification project",
+        "what is the semi categorized data extraction system",
+        "tell me about your OCR project",
+        "how does your document extraction project work",
+        "what was your document processing project",
+        "tell me about your first project",
+        "how did you use NLP in your project",
+        "what technologies did you use for document verification",
+        "what is your text extraction project",
+        "how do you extract text from documents",
+        "what is the purpose of your document verification system",
+        "what was the accuracy of your document project",
+        "did you use Django for document processing",
+        "have you built an OCR application",
+        "what did you develop for document verification",
+        "how did you use a translation API",
+        "what is the result of your extraction project",
+        "tell me about your image text recognition project",
+        "which database did you use in document verification",
+        "describe your document extraction and verification system"
+      ],
+      "responses": [
+        "Divya developed the Semi-Categorized Data Extraction and Verification System using Python, Django, SQLite, Machine Learning, OCR, and NLP. It extracts, processes, verifies, and translates text from images and documents into English in real time. The project integrates a Translation API and SQLite and reports 80–85% accuracy in text verification and processing."
+      ]
+    },
+    {
+      "tag": "incident_intelligence_project",
+      "patterns": [
+        "what is your AI Incident Intelligence project",
+        "explain the incident intelligence system",
+        "tell me about your generative AI project",
+        "how did you use FastAPI in your project",
+        "what is your enterprise incident project",
+        "how does incident classification work in your project",
+        "tell me about your second project",
+        "what did you build with Hugging Face Transformers",
+        "what is the purpose of your incident system",
+        "how does your AI incident application work",
+        "what technologies did you use for incident intelligence",
+        "how do you prioritize incidents",
+        "what does your incident intelligence model do",
+        "how did you use LLMs in your project",
+        "what is your incident classification project",
+        "does your project generate incident summaries",
+        "what problem does your incident system solve",
+        "how does your project help support teams",
+        "tell me about your enterprise AI application",
+        "describe your AI incident management project"
+      ],
+      "responses": [
+        "Divya developed an AI Incident Intelligence System using Python, FastAPI, SQLite, Hugging Face Transformers, LLMs, and Generative AI. It classifies more than four incident categories, prioritizes incidents by urgency, and generates support-ready summaries from incident descriptions to streamline incident triage."
+      ]
+    },
+    {
+      "tag": "skillsync_project",
+      "patterns": [
+        "what is ACE SkillSync", "explain your SkillSync project",
+        "tell me about your recruitment matching system",
+        "how does your candidate matching project work",
+        "what is your skill based recruitment platform",
+        "how did you use Flask and MySQL",
+        "tell me about your third project",
+        "what is the accuracy of your matching system",
+        "what problem does SkillSync solve",
+        "how does your recruitment system filter candidates",
+        "what technologies were used in SkillSync",
+        "how many student profiles can the system filter",
+        "how do you match candidates to jobs",
+        "what is the purpose of the SkillSync application",
+        "tell me about your candidate selection project",
+        "did you use REST APIs in SkillSync",
+        "how does the student matching platform work",
+        "what criteria does your recruitment platform use",
+        "what is the result of your SkillSync project",
+        "describe your skill matching application"
+      ],
+      "responses": [
+        "ACE-SkillSync is a skill-based recruitment platform built with Python, Flask, MySQL, and REST APIs. It matches candidates with job requirements and filters more than 100 student profiles using skills, CGPA, and job criteria. Divya's resume reports 90% accuracy in candidate matching."
+      ]
+    },
+    {
+      "tag": "internships",
+      "patterns": [
+        "tell me about your internships", "where have you worked",
+        "what professional experience do you have",
+        "describe your work experience", "have you completed internships",
+        "what companies have you interned at", "tell me about your full stack experience",
+        "how many internships have you completed",
+        "what did you learn during your internships",
+        "what companies are on your resume",
+        "tell me about your industry experience",
+        "what practical development experience do you have",
+        "which roles have you worked in",
+        "what did you do during your internships",
+        "give me an overview of your work experience",
+        "where did you gain development experience",
+        "what work have you done as an intern",
+        "tell me about your internship responsibilities",
+        "which technologies did you use during internships",
+        "describe your professional development experience"
+      ],
+      "responses": [
+        "Divya completed a Full-Stack Development Internship at Cybomb Technologies in Chennai from January to May 2026 and another at SK Technologies in Villupuram from June to July 2025. Her work included React.js UI development, backend API integration, authentication, database operations, and CRUD functionality."
+      ]
+    },
+    {
+      "tag": "cybomb_experience",
+      "patterns": [
+        "what did you do at Cybomb", "tell me about your Cybomb internship",
+        "what was your role at Cybomb Technologies",
+        "describe your CRM development work",
+        "what did you build during your first internship",
+        "did you work with React and Node.js at Cybomb",
+        "what frontend work did you do at Cybomb",
+        "how many reusable components did you build",
+        "what technologies did you use at Cybomb",
+        "tell me about your CRM project",
+        "did you use MongoDB at Cybomb",
+        "what was your internship responsibility at Cybomb",
+        "did you develop dashboards during your internship",
+        "what did you do with Tailwind CSS at Cybomb",
+        "did you integrate backend APIs at Cybomb",
+        "what did you learn at Cybomb Technologies",
+        "tell me about your first company",
+        "how did you collaborate with your team at Cybomb",
+        "what UI components did you create",
+        "describe your Cybomb Technologies experience"
+      ],
+      "responses": [
+        "At Cybomb Technologies, Divya contributed to a CRM platform using React.js, Node.js, and MongoDB. She developed responsive frontend modules using React.js and Tailwind CSS, built six or more reusable UI components, integrated backend APIs, and worked on dashboards, drag-and-drop interfaces, and notifications. She also collaborated using Git."
+      ]
+    },
+    {
+      "tag": "sk_technologies_experience",
+      "patterns": [
+        "what did you do at SK Technologies",
+        "tell me about your SK Technologies internship",
+        "what was your role at SK Technologies",
+        "did you work with Firebase",
+        "what database work have you done",
+        "what did you learn in your second internship",
+        "did you write SQL queries during your internship",
+        "how did you use Python at SK Technologies",
+        "what was your internship project at SK Technologies",
+        "did you work with MySQL Workbench",
+        "what did you do with real time databases",
+        "did you implement CRUD operations at SK Technologies",
+        "tell me about your database internship experience",
+        "what tools did you use at SK Technologies",
+        "how did you handle database operations",
+        "did you implement authentication",
+        "what was your second internship",
+        "what did you do with Firebase authentication",
+        "describe your SK Technologies work",
+        "what backend tasks did you perform at SK Technologies"
+      ],
+      "responses": [
+        "At SK Technologies, Divya used Firebase for authentication and real-time database synchronization. She wrote SQL queries using MySQL Workbench, created Python scripts to interact with databases, performed CRUD operations, and assisted with backend development and data management."
+      ]
+    },
+    {
+      "tag": "education",
+      "patterns": [
+        "what is your educational qualification",
+        "where did you study", "which college did you attend",
+        "what degree do you have", "what is your CGPA",
+        "tell me about your academic background", "what did you study",
+        "what is your graduation qualification",
+        "which college did you graduate from",
+        "what did you study in college",
+        "where did you complete your degree",
+        "what is your degree and CGPA",
+        "what is your engineering branch",
+        "when did you study at Adhiyamaan College",
+        "what is your college name",
+        "tell me about your degree",
+        "what is your academic qualification",
+        "what is your branch of engineering",
+        "when did you graduate",
+        "what was your college CGPA"
+      ],
+      "responses": [
+        "Divya completed her Bachelor's degree in Computer Science and Engineering at Adhiyamaan College of Engineering, Hosur, from 2022 to 2026. Her CGPA is 8.83."
+      ]
+    },
+    {
+      "tag": "certifications",
+      "patterns": [
+        "what certifications do you have",
+        "tell me about your certificates",
+        "do you have a Python certificate",
+        "what technical courses have you completed",
+        "do you have a SQL certification",
+        "have you learned Generative AI",
+        "which certificates are on your resume",
+        "what online courses have you completed",
+        "do you have a Coursera certificate",
+        "what is your HackerRank certification",
+        "have you completed Google Generative AI training",
+        "what technical certifications have you earned",
+        "where did you learn Python basics",
+        "which platforms have you learned from",
+        "do you have a Google AI certificate",
+        "tell me about your learning certificates",
+        "what courses support your technical skills",
+        "have you earned any programming certificates",
+        "what certifications demonstrate your skills",
+        "list your technical certificates"
+      ],
+      "responses": [
+        "Divya's resume lists Python Basics from the University of Michigan on Coursera, HackerRank SQL (Basic), and Introduction to Generative AI from Google Skills."
+      ]
+    },
+    {
+      "tag": "achievements",
+      "patterns": [
+        "what are your achievements",
+        "have you participated in Smart India Hackathon",
+        "what competitions have you participated in",
+        "tell me about your hackathon experience",
+        "are you a Smart India Hackathon finalist",
+        "what accomplishments are on your resume",
+        "what awards have you received",
+        "did you participate in SIH 2024",
+        "what technical achievements do you have",
+        "have you been a hackathon finalist",
+        "what are your major accomplishments",
+        "tell me about your SIH achievement",
+        "what have you achieved during college",
+        "what is your biggest technical achievement",
+        "have you taken part in national hackathons",
+        "what recognitions have you received",
+        "what achievements show your technical skills",
+        "what hackathon did you participate in",
+        "tell me about your Smart India Hackathon result",
+        "list your major achievements"
+      ],
+      "responses": [
+        "Divya was a Smart India Hackathon 2024 Finalist. Her resume also highlights hands-on projects in AI incident intelligence, document extraction and verification, and skill-based recruitment matching."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "how can I contact Divya",
+        "what is your LinkedIn",
+        "what is your GitHub",
+        "where can I find your code",
+        "how can I connect with you",
+        "where can I see your portfolio",
+        "give me your contact details",
+        "what is Divya's email address",
+        "how can a recruiter reach you",
+        "share your professional profile",
+        "what is your GitHub username",
+        "where can I view your projects online",
+        "how can I contact you professionally",
+        "can I connect with Divya on LinkedIn",
+        "what is your LinkedIn profile URL",
+        "where is your source code hosted",
+        "how can I reach you for a job",
+        "what contact information is on your resume",
+        "where can I see your developer profile",
+        "share your GitHub profile"
+      ],
+      "responses": [
+        "You can connect with Divya on LinkedIn at linkedin.com/in/divya1012 and explore her code on GitHub at github.com/Divyadp1031. Her resume lists gurupriya313@gmail.com as her email address."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks", "thank you", "thanks NeuroChat",
+        "that was helpful", "thank you so much",
+        "great thanks", "thanks for the information",
+        "I appreciate your help", "thank you for answering",
+        "that helps a lot", "thanks for explaining",
+        "nice thank you", "very helpful thanks",
+        "thanks for sharing", "good answer thank you",
+        "thanks for your response", "many thanks",
+        "thank you for the details", "I got it thanks",
+        "okay thank you"
+      ],
+      "responses": [
+        "You're welcome! Feel free to ask about Divya's skills, projects, internships, education, or achievements."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye", "goodbye", "see you later",
+        "thanks bye", "that's all", "have a nice day",
+        "talk to you later", "I am leaving",
+        "bye NeuroChat", "goodbye assistant",
+        "see you", "catch you later", "end chat",
+        "exit chat", "close conversation",
+        "I have no more questions", "that's enough thanks",
+        "it was nice talking to you", "have a good day",
+        "see you next time"
+      ],
+      "responses": [
+        "Thanks for visiting Divya's portfolio! Have a great day."
+      ]
+    }
+  ]
+}
